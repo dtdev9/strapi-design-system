@@ -60,8 +60,8 @@
   },
   "scripts": {
     "develop": "vite build --watch",
-    "build": "yarn build:prod",
-    "build:prod": "vite build",
+    "build": "node init && yarn build:prod",
+    "build:prod": "node init && vite build",
     "clean": "rm -rf dist node_modules",
     "generate:types": "tsc --noEmit false --emitDeclarationOnly --declarationDir dist",
     "lint": "eslint . --ext .js,.jsx,.tsx,.ts",
